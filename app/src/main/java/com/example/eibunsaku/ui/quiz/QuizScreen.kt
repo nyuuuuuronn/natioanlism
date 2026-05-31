@@ -159,10 +159,12 @@ private fun InputArea(
     Spacer(Modifier.height(12.dp))
 
     if (grading) {
-        Row(verticalAlignment = Alignment.CenterVertically) {
+        Row(
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.spacedBy(12.dp),
+        ) {
             CircularProgressIndicator(color = Amber500, strokeWidth = 2.dp, modifier = Modifier.height(20.dp))
-            Spacer(Modifier.weight(0.05f))
-            Text("  採点中... Haiku 4.5", color = Stone400)
+            Text("採点中... Haiku 4.5", color = Stone400)
         }
     } else {
         Button(
@@ -210,7 +212,6 @@ private fun ResultArea(
                 fontSize = 40.sp,
                 fontWeight = FontWeight.Bold,
             )
-            Spacer(Modifier.height(0.dp))
             Column(Modifier.padding(start = 16.dp)) {
                 Text("${result.score}点", color = Stone100, fontSize = 28.sp, fontWeight = FontWeight.Bold)
                 if (result.label.isNotBlank()) {
