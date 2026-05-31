@@ -1,0 +1,8 @@
+# Copy this file to "local.properties" and fill in your values.
+# local.properties is git-ignored and must NEVER be committed.
+
+# Android SDK location (Android Studio usually fills this in automatically):
+# sdk.dir=/Users/you/Library/Android/sdk
+
+# Anthropic API key for AI grading (Haiku 4.5):
+ANTHROPIC_API_KEY=sk-ant-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx

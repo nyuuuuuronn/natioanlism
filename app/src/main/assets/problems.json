@@ -1,0 +1,1652 @@
+[
+  {
+    "jp": "配管の応力解析は来週完了予定です。",
+    "model": "The piping stress analysis is scheduled to be completed next week.",
+    "category": "piping"
+  },
+  {
+    "jp": "ポンプの吐出圧力を確認していただけますか?",
+    "model": "Could you check the discharge pressure of the pump?",
+    "category": "piping"
+  },
+  {
+    "jp": "配管アイソメ図の改訂版を金曜までに発行します。",
+    "model": "We will issue the revised piping isometric drawings by Friday.",
+    "category": "piping"
+  },
+  {
+    "jp": "この配管ラインの定格圧力は10バールです。",
+    "model": "The design pressure of this piping line is 10 bar.",
+    "category": "piping"
+  },
+  {
+    "jp": "弁の交換には2時間ほどかかります。",
+    "model": "Replacing the valve will take about two hours.",
+    "category": "piping"
+  },
+  {
+    "jp": "サポートの追加が必要かどうか確認してください。",
+    "model": "Please confirm whether additional supports are required.",
+    "category": "piping"
+  },
+  {
+    "jp": "配管材質はステンレス鋼304に変更されました。",
+    "model": "The piping material has been changed to stainless steel 304.",
+    "category": "piping"
+  },
+  {
+    "jp": "ラインリストを最新版に更新してください。",
+    "model": "Please update the line list to the latest revision.",
+    "category": "piping"
+  },
+  {
+    "jp": "フランジの締め付けトルクを規定値に合わせてください。",
+    "model": "Please tighten the flange bolts to the specified torque.",
+    "category": "piping"
+  },
+  {
+    "jp": "この継手は溶接接続にする必要があります。",
+    "model": "This joint needs to be a welded connection.",
+    "category": "piping"
+  },
+  {
+    "jp": "配管のスレッドサイズはどのくらいですか?",
+    "model": "What is the thread size of the piping?",
+    "category": "piping"
+  },
+  {
+    "jp": "ホットタップ作業の前に圧力を確認してください。",
+    "model": "Please verify the pressure before the hot tapping work.",
+    "category": "piping"
+  },
+  {
+    "jp": "保温材の厚さは50ミリで指定されています。",
+    "model": "The insulation thickness is specified as 50 millimeters.",
+    "category": "piping"
+  },
+  {
+    "jp": "配管ルートの干渉が見つかりました。",
+    "model": "We found a clash in the piping routing.",
+    "category": "piping"
+  },
+  {
+    "jp": "リークテストは明日実施予定です。",
+    "model": "The leak test is scheduled for tomorrow.",
+    "category": "piping"
+  },
+  {
+    "jp": "ベントとドレンの位置を再検討する必要があります。",
+    "model": "We need to reconsider the locations of vents and drains.",
+    "category": "piping"
+  },
+  {
+    "jp": "配管サポートのスパンは仕様書に従ってください。",
+    "model": "Please follow the specification for piping support spans.",
+    "category": "piping"
+  },
+  {
+    "jp": "PFD と P&ID の整合性を確認してください。",
+    "model": "Please check the consistency between the PFD and P&ID.",
+    "category": "piping"
+  },
+  {
+    "jp": "弁の開閉方向を図面に明記してください。",
+    "model": "Please clearly indicate the valve opening direction on the drawing.",
+    "category": "piping"
+  },
+  {
+    "jp": "配管の熱膨張を考慮する必要があります。",
+    "model": "We need to consider thermal expansion of the piping.",
+    "category": "piping"
+  },
+  {
+    "jp": "減圧弁の設定値を見直してください。",
+    "model": "Please review the setpoint of the pressure reducing valve.",
+    "category": "piping"
+  },
+  {
+    "jp": "配管系統図に最新の変更を反映しました。",
+    "model": "We have reflected the latest changes in the piping diagram.",
+    "category": "piping"
+  },
+  {
+    "jp": "この配管は耐熱仕様にする必要があります。",
+    "model": "This piping needs to meet heat-resistant specifications.",
+    "category": "piping"
+  },
+  {
+    "jp": "圧力試験は規定の1.5倍の圧力で実施します。",
+    "model": "The pressure test will be conducted at 1.5 times the design pressure.",
+    "category": "piping"
+  },
+  {
+    "jp": "ガスケットの材質を確認してください。",
+    "model": "Please check the gasket material.",
+    "category": "piping"
+  },
+  {
+    "jp": "配管のシュー位置を調整する必要があります。",
+    "model": "We need to adjust the position of the pipe shoes.",
+    "category": "piping"
+  },
+  {
+    "jp": "バタフライ弁の設置方向に注意してください。",
+    "model": "Please pay attention to the installation direction of the butterfly valve.",
+    "category": "piping"
+  },
+  {
+    "jp": "配管のフラッシング作業は今週末に実施します。",
+    "model": "The piping flushing will be carried out this weekend.",
+    "category": "piping"
+  },
+  {
+    "jp": "ストレーナーの目詰まりを確認してください。",
+    "model": "Please check the strainer for clogging.",
+    "category": "piping"
+  },
+  {
+    "jp": "配管のスロープは仕様通りに確保してください。",
+    "model": "Please ensure the piping slope as specified.",
+    "category": "piping"
+  },
+  {
+    "jp": "高温配管にはエキスパンションループが必要です。",
+    "model": "Expansion loops are required for high-temperature piping.",
+    "category": "piping"
+  },
+  {
+    "jp": "ノズルの向きを再確認してください。",
+    "model": "Please double-check the orientation of the nozzles.",
+    "category": "piping"
+  },
+  {
+    "jp": "ドレン弁は最低点に設置してください。",
+    "model": "Please install the drain valve at the lowest point.",
+    "category": "piping"
+  },
+  {
+    "jp": "配管のサイズアップが必要かもしれません。",
+    "model": "We may need to increase the pipe size.",
+    "category": "piping"
+  },
+  {
+    "jp": "弁のシートリーケージを点検してください。",
+    "model": "Please inspect the valve for seat leakage.",
+    "category": "piping"
+  },
+  {
+    "jp": "熱交換器の伝熱面積を再計算しました。",
+    "model": "We have recalculated the heat transfer area of the heat exchanger.",
+    "category": "equipment"
+  },
+  {
+    "jp": "圧力容器の設計温度は150度です。",
+    "model": "The design temperature of the pressure vessel is 150 degrees Celsius.",
+    "category": "equipment"
+  },
+  {
+    "jp": "ポンプの容量は流量に基づいて決定されます。",
+    "model": "The pump capacity is determined based on the flow rate.",
+    "category": "equipment"
+  },
+  {
+    "jp": "コンプレッサーの定期点検は来月予定されています。",
+    "model": "The compressor's periodic inspection is scheduled for next month.",
+    "category": "equipment"
+  },
+  {
+    "jp": "タンクの容量は500立方メートルです。",
+    "model": "The tank capacity is 500 cubic meters.",
+    "category": "equipment"
+  },
+  {
+    "jp": "モーターの定格出力を確認してください。",
+    "model": "Please check the rated power of the motor.",
+    "category": "equipment"
+  },
+  {
+    "jp": "この機器は防爆仕様である必要があります。",
+    "model": "This equipment needs to be explosion-proof.",
+    "category": "equipment"
+  },
+  {
+    "jp": "ベアリングの振動値が許容範囲を超えています。",
+    "model": "The bearing vibration exceeds the allowable range.",
+    "category": "equipment"
+  },
+  {
+    "jp": "撹拌機のRPMは仕様通りに設定してください。",
+    "model": "Please set the agitator RPM as specified.",
+    "category": "equipment"
+  },
+  {
+    "jp": "蒸気タービンの効率は85パーセントです。",
+    "model": "The efficiency of the steam turbine is 85 percent.",
+    "category": "equipment"
+  },
+  {
+    "jp": "塔内部のトレイ枚数を確認してください。",
+    "model": "Please verify the number of trays inside the column.",
+    "category": "equipment"
+  },
+  {
+    "jp": "新しいフィルターは来週納入予定です。",
+    "model": "The new filter is scheduled for delivery next week.",
+    "category": "equipment"
+  },
+  {
+    "jp": "予備部品の在庫を補充する必要があります。",
+    "model": "We need to replenish the spare parts inventory.",
+    "category": "equipment"
+  },
+  {
+    "jp": "機器のシリアル番号を記録に残してください。",
+    "model": "Please record the serial number of the equipment.",
+    "category": "equipment"
+  },
+  {
+    "jp": "この機器の据付図はどこにありますか?",
+    "model": "Where can I find the installation drawing for this equipment?",
+    "category": "equipment"
+  },
+  {
+    "jp": "ポンプのキャビテーションを防ぐ必要があります。",
+    "model": "We need to prevent cavitation in the pump.",
+    "category": "equipment"
+  },
+  {
+    "jp": "メカニカルシールの交換時期です。",
+    "model": "It is time to replace the mechanical seal.",
+    "category": "equipment"
+  },
+  {
+    "jp": "圧力容器は応力除去のため熱処理されました。",
+    "model": "The pressure vessel was heat-treated for stress relief.",
+    "category": "equipment"
+  },
+  {
+    "jp": "ファンの羽根に損傷が見つかりました。",
+    "model": "Damage was found on the fan blades.",
+    "category": "equipment"
+  },
+  {
+    "jp": "リアクターの内張りはレンガで施工されています。",
+    "model": "The reactor lining is made of bricks.",
+    "category": "equipment"
+  },
+  {
+    "jp": "セパレーターの分離効率を改善する必要があります。",
+    "model": "We need to improve the separation efficiency of the separator.",
+    "category": "equipment"
+  },
+  {
+    "jp": "冷却塔の充填材を交換しました。",
+    "model": "We have replaced the packing material in the cooling tower.",
+    "category": "equipment"
+  },
+  {
+    "jp": "ボイラーの給水ポンプが故障しました。",
+    "model": "The boiler feed pump has failed.",
+    "category": "equipment"
+  },
+  {
+    "jp": "サイクロンの圧力損失を測定してください。",
+    "model": "Please measure the pressure drop across the cyclone.",
+    "category": "equipment"
+  },
+  {
+    "jp": "撹拌翼の腐食が進んでいます。",
+    "model": "Corrosion is progressing on the agitator blades.",
+    "category": "equipment"
+  },
+  {
+    "jp": "貯槽の液面計を校正する必要があります。",
+    "model": "The level gauge of the storage tank needs to be calibrated.",
+    "category": "equipment"
+  },
+  {
+    "jp": "この機器のメーカーはどこですか?",
+    "model": "Who is the manufacturer of this equipment?",
+    "category": "equipment"
+  },
+  {
+    "jp": "予備機への切り替え手順を確認してください。",
+    "model": "Please confirm the procedure for switching to the standby unit.",
+    "category": "equipment"
+  },
+  {
+    "jp": "潤滑油のサンプルを分析に出してください。",
+    "model": "Please send a lubricant sample for analysis.",
+    "category": "equipment"
+  },
+  {
+    "jp": "機器銘板の情報を記録してください。",
+    "model": "Please record the information on the nameplate.",
+    "category": "equipment"
+  },
+  {
+    "jp": "基本設計は今四半期内に完了します。",
+    "model": "The basic design will be completed within this quarter.",
+    "category": "design"
+  },
+  {
+    "jp": "設計変更の影響範囲を評価しています。",
+    "model": "We are evaluating the impact of the design change.",
+    "category": "design"
+  },
+  {
+    "jp": "3Dモデルのレビューは来週開始されます。",
+    "model": "The 3D model review will start next week.",
+    "category": "design"
+  },
+  {
+    "jp": "設計パラメータの仮定条件を見直してください。",
+    "model": "Please review the assumptions for the design parameters.",
+    "category": "design"
+  },
+  {
+    "jp": "図面の改訂版を添付いたします。",
+    "model": "Please find the revised drawing attached.",
+    "category": "design"
+  },
+  {
+    "jp": "この設計は最新の規格に準拠しています。",
+    "model": "This design complies with the latest standards.",
+    "category": "design"
+  },
+  {
+    "jp": "詳細設計の進捗は60パーセントです。",
+    "model": "The detailed design progress is 60 percent.",
+    "category": "design"
+  },
+  {
+    "jp": "プロセスフロー図を共有していただけますか?",
+    "model": "Could you share the process flow diagram?",
+    "category": "design"
+  },
+  {
+    "jp": "計算書は明日までに提出します。",
+    "model": "I will submit the calculation sheet by tomorrow.",
+    "category": "design"
+  },
+  {
+    "jp": "設計レビュー会議は水曜日に開催されます。",
+    "model": "The design review meeting will be held on Wednesday.",
+    "category": "design"
+  },
+  {
+    "jp": "レイアウト図を承認してから次に進んでください。",
+    "model": "Please proceed only after the layout drawing is approved.",
+    "category": "design"
+  },
+  {
+    "jp": "クライアントからのコメントを反映しました。",
+    "model": "We have incorporated the client's comments.",
+    "category": "design"
+  },
+  {
+    "jp": "この変更は設計コストに影響します。",
+    "model": "This change will affect the engineering cost.",
+    "category": "design"
+  },
+  {
+    "jp": "一般配置図を更新する必要があります。",
+    "model": "We need to update the general arrangement drawing.",
+    "category": "design"
+  },
+  {
+    "jp": "設計図面の最終版を送付します。",
+    "model": "I will send the final version of the design drawings.",
+    "category": "design"
+  },
+  {
+    "jp": "この仕様は契約書に明記されています。",
+    "model": "This specification is stated in the contract.",
+    "category": "design"
+  },
+  {
+    "jp": "干渉チェックは完了しましたか?",
+    "model": "Has the clash check been completed?",
+    "category": "design"
+  },
+  {
+    "jp": "設計マージンを十分に確保してください。",
+    "model": "Please ensure a sufficient design margin.",
+    "category": "design"
+  },
+  {
+    "jp": "FEED フェーズは予定通り完了しました。",
+    "model": "The FEED phase has been completed on schedule.",
+    "category": "design"
+  },
+  {
+    "jp": "設計基準書を確認してください。",
+    "model": "Please refer to the design basis document.",
+    "category": "design"
+  },
+  {
+    "jp": "材料表に変更点を反映してください。",
+    "model": "Please reflect the changes in the material list.",
+    "category": "design"
+  },
+  {
+    "jp": "電気負荷リストを更新する必要があります。",
+    "model": "We need to update the electrical load list.",
+    "category": "design"
+  },
+  {
+    "jp": "計装ループ図の確認をお願いします。",
+    "model": "Please review the instrument loop diagrams.",
+    "category": "design"
+  },
+  {
+    "jp": "ケーブルルートを最適化しました。",
+    "model": "We have optimized the cable routing.",
+    "category": "design"
+  },
+  {
+    "jp": "設計の前提条件が変更されました。",
+    "model": "The design assumptions have been changed.",
+    "category": "design"
+  },
+  {
+    "jp": "ハザード解析の結果を共有します。",
+    "model": "I will share the results of the hazard analysis.",
+    "category": "design"
+  },
+  {
+    "jp": "図面のリビジョン管理を徹底してください。",
+    "model": "Please ensure strict revision control of the drawings.",
+    "category": "design"
+  },
+  {
+    "jp": "設計変更要求書を提出してください。",
+    "model": "Please submit a design change request.",
+    "category": "design"
+  },
+  {
+    "jp": "この機器は標準仕様で十分対応可能です。",
+    "model": "This equipment can be handled by standard specifications.",
+    "category": "design"
+  },
+  {
+    "jp": "概念設計の段階で代替案を検討します。",
+    "model": "We will consider alternative options at the conceptual design stage.",
+    "category": "design"
+  },
+  {
+    "jp": "プロセス条件の見直しが必要です。",
+    "model": "A review of the process conditions is required.",
+    "category": "design"
+  },
+  {
+    "jp": "図面承認の遅れがプロジェクトに影響しています。",
+    "model": "The delay in drawing approval is affecting the project.",
+    "category": "design"
+  },
+  {
+    "jp": "シングルラインダイアグラムを確認してください。",
+    "model": "Please check the single-line diagram.",
+    "category": "design"
+  },
+  {
+    "jp": "建設現場での安全教育は必須です。",
+    "model": "Safety training at the construction site is mandatory.",
+    "category": "construction"
+  },
+  {
+    "jp": "基礎工事は来月開始予定です。",
+    "model": "The foundation work is scheduled to start next month.",
+    "category": "construction"
+  },
+  {
+    "jp": "施工図に基づいて作業を進めてください。",
+    "model": "Please proceed with the work based on the construction drawings.",
+    "category": "construction"
+  },
+  {
+    "jp": "現場監督と工程を確認してください。",
+    "model": "Please confirm the schedule with the site supervisor.",
+    "category": "construction"
+  },
+  {
+    "jp": "クレーン作業中は立入禁止です。",
+    "model": "Entry is prohibited during crane operations.",
+    "category": "construction"
+  },
+  {
+    "jp": "鉄骨の建方は今週中に完了します。",
+    "model": "The steel erection will be completed this week.",
+    "category": "construction"
+  },
+  {
+    "jp": "コンクリート打設の前に配筋検査を行います。",
+    "model": "We will conduct a rebar inspection before pouring concrete.",
+    "category": "construction"
+  },
+  {
+    "jp": "現場での試運転は3月に予定されています。",
+    "model": "The site commissioning is scheduled for March.",
+    "category": "construction"
+  },
+  {
+    "jp": "足場の安全確認をお願いします。",
+    "model": "Please confirm the safety of the scaffolding.",
+    "category": "construction"
+  },
+  {
+    "jp": "悪天候のため作業が中断されました。",
+    "model": "The work has been suspended due to bad weather.",
+    "category": "construction"
+  },
+  {
+    "jp": "現場の進捗写真を毎日撮影してください。",
+    "model": "Please take progress photos of the site every day.",
+    "category": "construction"
+  },
+  {
+    "jp": "配管の敷設は予定通り進んでいます。",
+    "model": "The piping installation is progressing as planned.",
+    "category": "construction"
+  },
+  {
+    "jp": "重機オペレーターは資格保有者に限ります。",
+    "model": "Heavy machinery operators must hold valid certifications.",
+    "category": "construction"
+  },
+  {
+    "jp": "現場の整理整頓を徹底してください。",
+    "model": "Please keep the site clean and organized.",
+    "category": "construction"
+  },
+  {
+    "jp": "毎朝のツールボックスミーティングは8時開始です。",
+    "model": "The daily toolbox meeting starts at 8 a.m.",
+    "category": "construction"
+  },
+  {
+    "jp": "溶接工事は資格保有者のみ実施可能です。",
+    "model": "Only qualified welders are allowed to perform welding work.",
+    "category": "construction"
+  },
+  {
+    "jp": "現場入構時はヘルメットを必ず着用してください。",
+    "model": "Please always wear a hard hat when entering the site.",
+    "category": "construction"
+  },
+  {
+    "jp": "下請業者との調整は私が担当します。",
+    "model": "I will coordinate with the subcontractors.",
+    "category": "construction"
+  },
+  {
+    "jp": "据付精度は規定値以内に収まっています。",
+    "model": "The installation accuracy is within the specified tolerance.",
+    "category": "construction"
+  },
+  {
+    "jp": "塗装作業は気温5度以下では中止してください。",
+    "model": "Painting work should be suspended below 5 degrees Celsius.",
+    "category": "construction"
+  },
+  {
+    "jp": "電気工事の引き込みは来週完了予定です。",
+    "model": "The electrical service connection will be completed next week.",
+    "category": "construction"
+  },
+  {
+    "jp": "計器の取り付けは詳細図に従ってください。",
+    "model": "Please install the instruments according to the detail drawing.",
+    "category": "construction"
+  },
+  {
+    "jp": "現場で発見した問題は即座に報告してください。",
+    "model": "Please report any issues found on site immediately.",
+    "category": "construction"
+  },
+  {
+    "jp": "ローカルベンダーから資材を調達します。",
+    "model": "We will procure materials from local vendors.",
+    "category": "construction"
+  },
+  {
+    "jp": "現地土木工事は雨季前に完了させます。",
+    "model": "Civil work will be completed before the rainy season.",
+    "category": "construction"
+  },
+  {
+    "jp": "ベンダーから見積もりを3社取得しました。",
+    "model": "We have obtained quotations from three vendors.",
+    "category": "procurement"
+  },
+  {
+    "jp": "発注書は来週発行します。",
+    "model": "The purchase order will be issued next week.",
+    "category": "procurement"
+  },
+  {
+    "jp": "材料の納期が3週間遅れます。",
+    "model": "The material delivery will be delayed by three weeks.",
+    "category": "procurement"
+  },
+  {
+    "jp": "サプライヤーとの契約条件を再交渉しています。",
+    "model": "We are renegotiating the contract terms with the supplier.",
+    "category": "procurement"
+  },
+  {
+    "jp": "工場検査は来週月曜日に予定されています。",
+    "model": "The factory inspection is scheduled for next Monday.",
+    "category": "procurement"
+  },
+  {
+    "jp": "輸送中に機器が損傷しました。",
+    "model": "The equipment was damaged during transportation.",
+    "category": "procurement"
+  },
+  {
+    "jp": "請求書を経理部に転送してください。",
+    "model": "Please forward the invoice to the accounting department.",
+    "category": "procurement"
+  },
+  {
+    "jp": "明日までに見積もりを送ってください。",
+    "model": "Please send me the quotation by tomorrow.",
+    "category": "procurement"
+  },
+  {
+    "jp": "支払条件はネット30日です。",
+    "model": "The payment terms are net 30 days.",
+    "category": "procurement"
+  },
+  {
+    "jp": "この価格には輸送費が含まれていますか?",
+    "model": "Does this price include the shipping cost?",
+    "category": "procurement"
+  },
+  {
+    "jp": "代替サプライヤーを検討する必要があります。",
+    "model": "We need to consider an alternative supplier.",
+    "category": "procurement"
+  },
+  {
+    "jp": "船積み書類の写しを送付してください。",
+    "model": "Please send us a copy of the shipping documents.",
+    "category": "procurement"
+  },
+  {
+    "jp": "仕様書の最終版に基づいて発注します。",
+    "model": "We will place the order based on the final specification.",
+    "category": "procurement"
+  },
+  {
+    "jp": "通関手続きに2日かかります。",
+    "model": "Customs clearance takes two days.",
+    "category": "procurement"
+  },
+  {
+    "jp": "引き渡し条件はFOBですか、CIFですか?",
+    "model": "Are the delivery terms FOB or CIF?",
+    "category": "procurement"
+  },
+  {
+    "jp": "数量割引は可能ですか?",
+    "model": "Is a volume discount available?",
+    "category": "procurement"
+  },
+  {
+    "jp": "見積もり有効期限は30日間です。",
+    "model": "The quotation is valid for 30 days.",
+    "category": "procurement"
+  },
+  {
+    "jp": "現場直送の手配をお願いします。",
+    "model": "Please arrange direct shipment to the site.",
+    "category": "procurement"
+  },
+  {
+    "jp": "受入検査で不適合品が見つかりました。",
+    "model": "Non-conforming items were found during incoming inspection.",
+    "category": "procurement"
+  },
+  {
+    "jp": "原産地証明書が必要です。",
+    "model": "A certificate of origin is required.",
+    "category": "procurement"
+  },
+  {
+    "jp": "安全対策の見直しが必要です。",
+    "model": "We need to review our safety measures.",
+    "category": "safety"
+  },
+  {
+    "jp": "事故報告書を48時間以内に提出してください。",
+    "model": "Please submit the incident report within 48 hours.",
+    "category": "safety"
+  },
+  {
+    "jp": "保護具の着用は義務付けられています。",
+    "model": "Wearing personal protective equipment is mandatory.",
+    "category": "safety"
+  },
+  {
+    "jp": "リスクアセスメントを作業前に実施します。",
+    "model": "We will conduct a risk assessment before the work.",
+    "category": "safety"
+  },
+  {
+    "jp": "緊急時の連絡先を全員に共有してください。",
+    "model": "Please share the emergency contacts with everyone.",
+    "category": "safety"
+  },
+  {
+    "jp": "高所作業には許可証が必要です。",
+    "model": "A permit is required for working at heights.",
+    "category": "safety"
+  },
+  {
+    "jp": "ガス検知器を作業エリアに設置してください。",
+    "model": "Please install gas detectors in the work area.",
+    "category": "safety"
+  },
+  {
+    "jp": "ヒヤリハットの事例を共有しましょう。",
+    "model": "Let's share near-miss cases.",
+    "category": "safety"
+  },
+  {
+    "jp": "今月の無事故日数は45日です。",
+    "model": "We have had 45 days without an accident this month.",
+    "category": "safety"
+  },
+  {
+    "jp": "閉所作業前に酸素濃度を測定してください。",
+    "model": "Please measure the oxygen concentration before confined space entry.",
+    "category": "safety"
+  },
+  {
+    "jp": "火気使用作業には許可証が必要です。",
+    "model": "A hot work permit is required for any work involving open flames.",
+    "category": "safety"
+  },
+  {
+    "jp": "緊急停止ボタンの位置を全員に周知してください。",
+    "model": "Please make sure everyone knows the location of the emergency stop buttons.",
+    "category": "safety"
+  },
+  {
+    "jp": "安全パトロールは毎週金曜日に実施します。",
+    "model": "Safety patrols are conducted every Friday.",
+    "category": "safety"
+  },
+  {
+    "jp": "新人作業員には現場ツアーを実施してください。",
+    "model": "Please conduct a site tour for new workers.",
+    "category": "safety"
+  },
+  {
+    "jp": "化学物質の取り扱いには SDS を参照してください。",
+    "model": "Please refer to the SDS when handling chemicals.",
+    "category": "safety"
+  },
+  {
+    "jp": "労災が発生した場合は直ちに報告してください。",
+    "model": "Please report any work-related injuries immediately.",
+    "category": "safety"
+  },
+  {
+    "jp": "避難経路を全員に確認させてください。",
+    "model": "Please make sure everyone knows the evacuation routes.",
+    "category": "safety"
+  },
+  {
+    "jp": "ロックアウト・タグアウトの手順を遵守してください。",
+    "model": "Please follow the lockout-tagout procedure.",
+    "category": "safety"
+  },
+  {
+    "jp": "作業環境の温度管理にも注意してください。",
+    "model": "Please also pay attention to the temperature in the work environment.",
+    "category": "safety"
+  },
+  {
+    "jp": "安全観察を月に一度実施しています。",
+    "model": "We conduct safety observations once a month.",
+    "category": "safety"
+  },
+  {
+    "jp": "クライアントとの打ち合わせは木曜に再調整されました。",
+    "model": "The meeting with the client has been rescheduled to Thursday.",
+    "category": "meeting"
+  },
+  {
+    "jp": "アジェンダを事前に共有していただけますか?",
+    "model": "Could you share the agenda in advance?",
+    "category": "meeting"
+  },
+  {
+    "jp": "議事録は会議後24時間以内に展開します。",
+    "model": "I will distribute the meeting minutes within 24 hours.",
+    "category": "meeting"
+  },
+  {
+    "jp": "次回の進捗会議は来週金曜です。",
+    "model": "The next progress meeting is next Friday.",
+    "category": "meeting"
+  },
+  {
+    "jp": "皆さんのご意見をお聞かせください。",
+    "model": "I would like to hear your opinions.",
+    "category": "meeting"
+  },
+  {
+    "jp": "この件については別途打ち合わせましょう。",
+    "model": "Let's discuss this separately in another meeting.",
+    "category": "meeting"
+  },
+  {
+    "jp": "会議室を予約しておきます。",
+    "model": "I will book the meeting room.",
+    "category": "meeting"
+  },
+  {
+    "jp": "今日はオンラインで参加させていただきます。",
+    "model": "I will join online today.",
+    "category": "meeting"
+  },
+  {
+    "jp": "音声が聞こえにくいのでマイクをオンにしてください。",
+    "model": "I cannot hear you well. Could you turn on your microphone?",
+    "category": "meeting"
+  },
+  {
+    "jp": "画面共有していただけますか?",
+    "model": "Could you share your screen?",
+    "category": "meeting"
+  },
+  {
+    "jp": "前回の議事録を確認しましょう。",
+    "model": "Let's review the minutes of the previous meeting.",
+    "category": "meeting"
+  },
+  {
+    "jp": "アクションアイテムの担当者を決めましょう。",
+    "model": "Let's assign owners to the action items.",
+    "category": "meeting"
+  },
+  {
+    "jp": "時間が押しているので簡潔にお願いします。",
+    "model": "We are running out of time, so please keep it brief.",
+    "category": "meeting"
+  },
+  {
+    "jp": "この点について補足させてください。",
+    "model": "Let me add a few points on this matter.",
+    "category": "meeting"
+  },
+  {
+    "jp": "本日は時間を割いていただきありがとうございました。",
+    "model": "Thank you for your time today.",
+    "category": "meeting"
+  },
+  {
+    "jp": "ご確認のほどよろしくお願いいたします。",
+    "model": "Your confirmation would be appreciated.",
+    "category": "email"
+  },
+  {
+    "jp": "添付ファイルをご確認ください。",
+    "model": "Please find the attached file.",
+    "category": "email"
+  },
+  {
+    "jp": "ご返信お待ちしております。",
+    "model": "I look forward to your reply.",
+    "category": "email"
+  },
+  {
+    "jp": "詳細は別途メールにてお送りします。",
+    "model": "I will send the details in a separate email.",
+    "category": "email"
+  },
+  {
+    "jp": "お忙しいところ恐れ入りますが、ご対応をお願いします。",
+    "model": "I apologize for the inconvenience, but please handle this.",
+    "category": "email"
+  },
+  {
+    "jp": "本件についてご教示いただけますでしょうか。",
+    "model": "Could you please advise on this matter?",
+    "category": "email"
+  },
+  {
+    "jp": "急なお願いで恐縮ですが、ご検討ください。",
+    "model": "I apologize for the short notice, but please consider this.",
+    "category": "email"
+  },
+  {
+    "jp": "ご連絡が遅くなり申し訳ございません。",
+    "model": "I apologize for the delayed response.",
+    "category": "email"
+  },
+  {
+    "jp": "念のため再送いたします。",
+    "model": "I am resending this just in case.",
+    "category": "email"
+  },
+  {
+    "jp": "CCに山田さんを追加させていただきました。",
+    "model": "I have added Mr. Yamada in CC.",
+    "category": "email"
+  },
+  {
+    "jp": "本日中にご返答いただけますと幸いです。",
+    "model": "I would appreciate your response by the end of the day.",
+    "category": "email"
+  },
+  {
+    "jp": "下記の件についてご確認ください。",
+    "model": "Please review the matter below.",
+    "category": "email"
+  },
+  {
+    "jp": "工程表に遅延が発生しています。",
+    "model": "There is a delay in the schedule.",
+    "category": "schedule"
+  },
+  {
+    "jp": "クリティカルパスを再評価する必要があります。",
+    "model": "We need to reassess the critical path.",
+    "category": "schedule"
+  },
+  {
+    "jp": "プロジェクトの全体工程を見直しています。",
+    "model": "We are reviewing the overall project schedule.",
+    "category": "schedule"
+  },
+  {
+    "jp": "マイルストーンの達成状況を報告してください。",
+    "model": "Please report the status of the milestones.",
+    "category": "schedule"
+  },
+  {
+    "jp": "工程の前倒しは可能でしょうか?",
+    "model": "Is it possible to expedite the schedule?",
+    "category": "schedule"
+  },
+  {
+    "jp": "残りの作業期間は2か月です。",
+    "model": "The remaining work duration is two months.",
+    "category": "schedule"
+  },
+  {
+    "jp": "工程会議は毎週月曜日に行います。",
+    "model": "The schedule meeting is held every Monday.",
+    "category": "schedule"
+  },
+  {
+    "jp": "ガントチャートを最新版に更新してください。",
+    "model": "Please update the Gantt chart to the latest version.",
+    "category": "schedule"
+  },
+  {
+    "jp": "リソース配分を見直す必要があります。",
+    "model": "We need to review the resource allocation.",
+    "category": "schedule"
+  },
+  {
+    "jp": "並行作業でスケジュールを短縮します。",
+    "model": "We will shorten the schedule by working in parallel.",
+    "category": "schedule"
+  },
+  {
+    "jp": "進捗率は計画より5パーセント遅れています。",
+    "model": "The progress is 5 percent behind the plan.",
+    "category": "schedule"
+  },
+  {
+    "jp": "リカバリープランを提出してください。",
+    "model": "Please submit a recovery plan.",
+    "category": "schedule"
+  },
+  {
+    "jp": "週報を毎週金曜日までに提出してください。",
+    "model": "Please submit the weekly report by every Friday.",
+    "category": "schedule"
+  },
+  {
+    "jp": "プロジェクト完了予定日は12月31日です。",
+    "model": "The project is scheduled to be completed on December 31st.",
+    "category": "schedule"
+  },
+  {
+    "jp": "前工程の遅れが影響しています。",
+    "model": "The delay in the previous process is affecting us.",
+    "category": "schedule"
+  },
+  {
+    "jp": "品質検査の結果を共有します。",
+    "model": "I will share the results of the quality inspection.",
+    "category": "quality"
+  },
+  {
+    "jp": "不適合品が見つかりました。",
+    "model": "A non-conforming item was found.",
+    "category": "quality"
+  },
+  {
+    "jp": "再検査を実施する必要があります。",
+    "model": "We need to perform a re-inspection.",
+    "category": "quality"
+  },
+  {
+    "jp": "品質管理計画書を更新しました。",
+    "model": "We have updated the quality control plan.",
+    "category": "quality"
+  },
+  {
+    "jp": "ミルシートを提出してください。",
+    "model": "Please submit the mill certificate.",
+    "category": "quality"
+  },
+  {
+    "jp": "溶接部の非破壊検査を実施します。",
+    "model": "We will perform non-destructive testing on the welds.",
+    "category": "quality"
+  },
+  {
+    "jp": "寸法公差は規格内に収まっています。",
+    "model": "The dimensional tolerance is within specification.",
+    "category": "quality"
+  },
+  {
+    "jp": "材料証明書の原本を保管してください。",
+    "model": "Please keep the original material certificate on file.",
+    "category": "quality"
+  },
+  {
+    "jp": "QA/QC マネージャーが工場検査に立ち会います。",
+    "model": "The QA/QC manager will witness the factory inspection.",
+    "category": "quality"
+  },
+  {
+    "jp": "ITP に従って検査を進めてください。",
+    "model": "Please proceed with inspections according to the ITP.",
+    "category": "quality"
+  },
+  {
+    "jp": "是正処置を1週間以内に実施してください。",
+    "model": "Please implement corrective actions within one week.",
+    "category": "quality"
+  },
+  {
+    "jp": "品質記録は10年間保管されます。",
+    "model": "Quality records will be retained for 10 years.",
+    "category": "quality"
+  },
+  {
+    "jp": "外観検査の合格率は99パーセントです。",
+    "model": "The pass rate for visual inspection is 99 percent.",
+    "category": "quality"
+  },
+  {
+    "jp": "受入基準を明確に定義する必要があります。",
+    "model": "We need to clearly define the acceptance criteria.",
+    "category": "quality"
+  },
+  {
+    "jp": "監査の指摘事項に対応してください。",
+    "model": "Please address the audit findings.",
+    "category": "quality"
+  },
+  {
+    "jp": "試運転前にすべてのインターロックを確認します。",
+    "model": "We will verify all interlocks before commissioning.",
+    "category": "commissioning"
+  },
+  {
+    "jp": "性能試験は2日間にわたって実施されます。",
+    "model": "The performance test will be conducted over two days.",
+    "category": "commissioning"
+  },
+  {
+    "jp": "プラントは予定通り稼働しています。",
+    "model": "The plant is running as scheduled.",
+    "category": "commissioning"
+  },
+  {
+    "jp": "予備運転は来週開始予定です。",
+    "model": "Pre-commissioning is scheduled to start next week.",
+    "category": "commissioning"
+  },
+  {
+    "jp": "試運転手順書の最終版を共有します。",
+    "model": "I will share the final version of the commissioning procedure.",
+    "category": "commissioning"
+  },
+  {
+    "jp": "計装ループのチェックは完了しました。",
+    "model": "The instrument loop checks have been completed.",
+    "category": "commissioning"
+  },
+  {
+    "jp": "システム引き渡しは来月予定です。",
+    "model": "The system handover is scheduled for next month.",
+    "category": "commissioning"
+  },
+  {
+    "jp": "保証性能を達成しました。",
+    "model": "We have achieved the guaranteed performance.",
+    "category": "commissioning"
+  },
+  {
+    "jp": "運転員のトレーニングは完了しました。",
+    "model": "Operator training has been completed.",
+    "category": "commissioning"
+  },
+  {
+    "jp": "プラントの起動シーケンスを確認してください。",
+    "model": "Please verify the plant startup sequence.",
+    "category": "commissioning"
+  },
+  {
+    "jp": "蒸気吹き出し作業は今晩実施します。",
+    "model": "Steam blowing will be performed tonight.",
+    "category": "commissioning"
+  },
+  {
+    "jp": "運転データのトレンドを分析しています。",
+    "model": "We are analyzing the operating data trends.",
+    "category": "commissioning"
+  },
+  {
+    "jp": "不具合リストを更新してください。",
+    "model": "Please update the punch list.",
+    "category": "commissioning"
+  },
+  {
+    "jp": "緊急停止テストは正常に完了しました。",
+    "model": "The emergency shutdown test was completed successfully.",
+    "category": "commissioning"
+  },
+  {
+    "jp": "プラント引き渡し証明書に署名しました。",
+    "model": "I have signed the plant handover certificate.",
+    "category": "commissioning"
+  },
+  {
+    "jp": "条件について再検討していただけますか?",
+    "model": "Could you reconsider the terms?",
+    "category": "negotiation"
+  },
+  {
+    "jp": "もう少しお値引きいただけないでしょうか?",
+    "model": "Could you offer a further discount?",
+    "category": "negotiation"
+  },
+  {
+    "jp": "納期の短縮は可能ですか?",
+    "model": "Is it possible to shorten the delivery time?",
+    "category": "negotiation"
+  },
+  {
+    "jp": "予算の関係で見直しをお願いします。",
+    "model": "Due to budget constraints, we need to revise this.",
+    "category": "negotiation"
+  },
+  {
+    "jp": "契約書の最終版を確認してください。",
+    "model": "Please review the final version of the contract.",
+    "category": "negotiation"
+  },
+  {
+    "jp": "支払条件について交渉したいと思います。",
+    "model": "I would like to negotiate the payment terms.",
+    "category": "negotiation"
+  },
+  {
+    "jp": "この条件を受け入れることはできません。",
+    "model": "We cannot accept these terms.",
+    "category": "negotiation"
+  },
+  {
+    "jp": "妥協案を提案させてください。",
+    "model": "Let me propose a compromise.",
+    "category": "negotiation"
+  },
+  {
+    "jp": "上司と相談してから回答します。",
+    "model": "I will get back to you after consulting with my supervisor.",
+    "category": "negotiation"
+  },
+  {
+    "jp": "契約条件の修正を依頼します。",
+    "model": "We would like to request amendments to the contract.",
+    "category": "negotiation"
+  },
+  {
+    "jp": "本件は弊社にとって優先案件です。",
+    "model": "This is a priority matter for our company.",
+    "category": "negotiation"
+  },
+  {
+    "jp": "両社にとってウィンウィンの条件を目指しましょう。",
+    "model": "Let's aim for win-win terms for both companies.",
+    "category": "negotiation"
+  },
+  {
+    "jp": "この条件であれば前向きに検討できます。",
+    "model": "We can consider this favorably under these terms.",
+    "category": "negotiation"
+  },
+  {
+    "jp": "ペナルティ条項を削除していただけますか?",
+    "model": "Could you remove the penalty clause?",
+    "category": "negotiation"
+  },
+  {
+    "jp": "保証期間は2年間でいかがでしょうか?",
+    "model": "How about a warranty period of two years?",
+    "category": "negotiation"
+  },
+  {
+    "jp": "本日の作業状況をご報告します。",
+    "model": "I would like to report on today's work status.",
+    "category": "report"
+  },
+  {
+    "jp": "進捗率は予定通り80パーセントです。",
+    "model": "The progress is at 80 percent, as planned.",
+    "category": "report"
+  },
+  {
+    "jp": "問題なく作業が完了しました。",
+    "model": "The work was completed without any issues.",
+    "category": "report"
+  },
+  {
+    "jp": "週次報告書を提出いたします。",
+    "model": "I am submitting the weekly report.",
+    "category": "report"
+  },
+  {
+    "jp": "現状の課題を3点ご報告します。",
+    "model": "I would like to report three current issues.",
+    "category": "report"
+  },
+  {
+    "jp": "原因究明の結果をご報告します。",
+    "model": "I will report the results of the root cause investigation.",
+    "category": "report"
+  },
+  {
+    "jp": "対策を講じる必要があります。",
+    "model": "We need to take countermeasures.",
+    "category": "report"
+  },
+  {
+    "jp": "コストオーバーランの原因は材料費の高騰です。",
+    "model": "The cost overrun is due to rising material prices.",
+    "category": "report"
+  },
+  {
+    "jp": "再発防止策を策定しました。",
+    "model": "We have developed measures to prevent recurrence.",
+    "category": "report"
+  },
+  {
+    "jp": "現在の状況を端的にお伝えします。",
+    "model": "Let me briefly explain the current situation.",
+    "category": "report"
+  },
+  {
+    "jp": "サマリーを冒頭にお付けしました。",
+    "model": "I have included a summary at the beginning.",
+    "category": "report"
+  },
+  {
+    "jp": "詳細は別添の通りです。",
+    "model": "Please refer to the attachment for details.",
+    "category": "report"
+  },
+  {
+    "jp": "次回の報告は来週月曜日に行います。",
+    "model": "The next report will be on Monday next week.",
+    "category": "report"
+  },
+  {
+    "jp": "経営陣への報告資料を作成しています。",
+    "model": "I am preparing a report for the management.",
+    "category": "report"
+  },
+  {
+    "jp": "予定より2週間早く完了する見込みです。",
+    "model": "We expect to complete it two weeks ahead of schedule.",
+    "category": "report"
+  },
+  {
+    "jp": "現場で問題が発生しました。",
+    "model": "An issue has occurred at the site.",
+    "category": "troubleshooting"
+  },
+  {
+    "jp": "原因を調査中です。",
+    "model": "We are investigating the cause.",
+    "category": "troubleshooting"
+  },
+  {
+    "jp": "応急処置を講じました。",
+    "model": "We have taken temporary measures.",
+    "category": "troubleshooting"
+  },
+  {
+    "jp": "再発防止のため対策を講じます。",
+    "model": "We will take measures to prevent recurrence.",
+    "category": "troubleshooting"
+  },
+  {
+    "jp": "復旧の見通しは2時間後です。",
+    "model": "We expect to recover in two hours.",
+    "category": "troubleshooting"
+  },
+  {
+    "jp": "影響範囲を確認しています。",
+    "model": "We are checking the impact.",
+    "category": "troubleshooting"
+  },
+  {
+    "jp": "至急ご対応をお願いします。",
+    "model": "We kindly request your immediate response.",
+    "category": "troubleshooting"
+  },
+  {
+    "jp": "システムが一時的に停止しました。",
+    "model": "The system has temporarily stopped.",
+    "category": "troubleshooting"
+  },
+  {
+    "jp": "メーカーに問い合わせました。",
+    "model": "We have contacted the manufacturer.",
+    "category": "troubleshooting"
+  },
+  {
+    "jp": "代替手段を検討しています。",
+    "model": "We are considering alternative methods.",
+    "category": "troubleshooting"
+  },
+  {
+    "jp": "問題は解決しました。",
+    "model": "The issue has been resolved.",
+    "category": "troubleshooting"
+  },
+  {
+    "jp": "根本原因の特定が必要です。",
+    "model": "We need to identify the root cause.",
+    "category": "troubleshooting"
+  },
+  {
+    "jp": "ご迷惑をおかけし申し訳ございません。",
+    "model": "We apologize for the inconvenience caused.",
+    "category": "troubleshooting"
+  },
+  {
+    "jp": "ダウンタイムを最小限に抑えます。",
+    "model": "We will minimize the downtime.",
+    "category": "troubleshooting"
+  },
+  {
+    "jp": "緊急対応チームを編成しました。",
+    "model": "We have organized an emergency response team.",
+    "category": "troubleshooting"
+  },
+  {
+    "jp": "予算超過の主な原因は何ですか?",
+    "model": "What is the main reason for the budget overrun?",
+    "category": "general"
+  },
+  {
+    "jp": "仕様書の最新版を共有してください。",
+    "model": "Please share the latest version of the specification.",
+    "category": "general"
+  },
+  {
+    "jp": "コスト削減の提案を歓迎します。",
+    "model": "We welcome suggestions for cost reduction.",
+    "category": "general"
+  },
+  {
+    "jp": "プロジェクトのリスクを特定しました。",
+    "model": "We have identified the project risks.",
+    "category": "general"
+  },
+  {
+    "jp": "この問題の根本原因を分析する必要があります。",
+    "model": "We need to analyze the root cause of this issue.",
+    "category": "general"
+  },
+  {
+    "jp": "彼は今週出張で不在です。",
+    "model": "He is away on a business trip this week.",
+    "category": "general"
+  },
+  {
+    "jp": "後ほど折り返しご連絡します。",
+    "model": "I will get back to you later.",
+    "category": "general"
+  },
+  {
+    "jp": "ご理解いただきありがとうございます。",
+    "model": "Thank you for your understanding.",
+    "category": "general"
+  },
+  {
+    "jp": "ご協力をお願いいたします。",
+    "model": "Your cooperation would be appreciated.",
+    "category": "general"
+  },
+  {
+    "jp": "現状のままで進めて問題ありません。",
+    "model": "We can proceed as is without any issues.",
+    "category": "general"
+  },
+  {
+    "jp": "彼は当該分野の専門家です。",
+    "model": "He is an expert in this field.",
+    "category": "general"
+  },
+  {
+    "jp": "私の専門外なので確認させてください。",
+    "model": "This is outside my expertise, so let me check.",
+    "category": "general"
+  },
+  {
+    "jp": "弊社では似た案件の経験があります。",
+    "model": "We have experience with similar projects.",
+    "category": "general"
+  },
+  {
+    "jp": "時差の関係で明日の朝にお返事します。",
+    "model": "I will reply tomorrow morning due to the time difference.",
+    "category": "general"
+  },
+  {
+    "jp": "情報の取り扱いには注意してください。",
+    "model": "Please handle the information with care.",
+    "category": "general"
+  },
+  {
+    "jp": "守秘義務契約を結んでいます。",
+    "model": "We have signed a non-disclosure agreement.",
+    "category": "general"
+  },
+  {
+    "jp": "個人的な意見を申し上げてもよろしいですか?",
+    "model": "May I share my personal opinion?",
+    "category": "general"
+  },
+  {
+    "jp": "現地時間ではいつになりますか?",
+    "model": "What time would that be in local time?",
+    "category": "general"
+  },
+  {
+    "jp": "ご意見ありがとうございます。",
+    "model": "Thank you for your input.",
+    "category": "general"
+  },
+  {
+    "jp": "本件は最優先で対応いたします。",
+    "model": "We will treat this as the top priority.",
+    "category": "general"
+  },
+  {
+    "jp": "ヒート&マテリアルバランスを完成させました。",
+    "model": "We have completed the heat and material balance.",
+    "category": "process"
+  },
+  {
+    "jp": "プロセスシミュレーションの結果を共有します。",
+    "model": "I will share the results of the process simulation.",
+    "category": "process"
+  },
+  {
+    "jp": "反応器の滞留時間は2時間です。",
+    "model": "The residence time in the reactor is two hours.",
+    "category": "process"
+  },
+  {
+    "jp": "蒸留塔の還流比を最適化する必要があります。",
+    "model": "We need to optimize the reflux ratio of the distillation column.",
+    "category": "process"
+  },
+  {
+    "jp": "プロセス条件は温度80度、圧力5バールです。",
+    "model": "The process conditions are 80 degrees Celsius and 5 bar.",
+    "category": "process"
+  },
+  {
+    "jp": "物質収支を再計算してください。",
+    "model": "Please recalculate the mass balance.",
+    "category": "process"
+  },
+  {
+    "jp": "熱収支に誤差が見られます。",
+    "model": "There is a discrepancy in the heat balance.",
+    "category": "process"
+  },
+  {
+    "jp": "触媒の活性が低下しています。",
+    "model": "The catalyst activity is decreasing.",
+    "category": "process"
+  },
+  {
+    "jp": "反応の選択性を向上させる必要があります。",
+    "model": "We need to improve the reaction selectivity.",
+    "category": "process"
+  },
+  {
+    "jp": "未反応原料はリサイクルラインに戻します。",
+    "model": "Unreacted feedstock is returned to the recycle line.",
+    "category": "process"
+  },
+  {
+    "jp": "プロセスの収率は92パーセントです。",
+    "model": "The process yield is 92 percent.",
+    "category": "process"
+  },
+  {
+    "jp": "運転条件のウィンドウを定義してください。",
+    "model": "Please define the operating window.",
+    "category": "process"
+  },
+  {
+    "jp": "製品純度の規格は99.5パーセント以上です。",
+    "model": "The product purity specification is 99.5 percent or higher.",
+    "category": "process"
+  },
+  {
+    "jp": "サイドストリームの組成を分析しています。",
+    "model": "We are analyzing the composition of the side stream.",
+    "category": "process"
+  },
+  {
+    "jp": "プロセスフロー図にユーティリティ条件を記載してください。",
+    "model": "Please indicate the utility conditions on the process flow diagram.",
+    "category": "process"
+  },
+  {
+    "jp": "エネルギー消費量を10パーセント削減できます。",
+    "model": "We can reduce energy consumption by 10 percent.",
+    "category": "process"
+  },
+  {
+    "jp": "ピンチ解析の結果に基づいて熱回収を最適化します。",
+    "model": "We will optimize heat recovery based on the pinch analysis.",
+    "category": "process"
+  },
+  {
+    "jp": "蒸気消費量はトン当たり1.2トンです。",
+    "model": "The steam consumption is 1.2 tons per ton of product.",
+    "category": "process"
+  },
+  {
+    "jp": "原料の供給流量を再検討する必要があります。",
+    "model": "We need to reconsider the feedstock flow rate.",
+    "category": "process"
+  },
+  {
+    "jp": "気液分離器の設計が不十分かもしれません。",
+    "model": "The design of the gas-liquid separator may be insufficient.",
+    "category": "process"
+  },
+  {
+    "jp": "プロセス制御戦略を見直しています。",
+    "model": "We are reviewing the process control strategy.",
+    "category": "process"
+  },
+  {
+    "jp": "圧縮機の段間冷却が必要です。",
+    "model": "Inter-stage cooling for the compressor is required.",
+    "category": "process"
+  },
+  {
+    "jp": "反応の発熱を効果的に除去する必要があります。",
+    "model": "We need to effectively remove the reaction heat.",
+    "category": "process"
+  },
+  {
+    "jp": "プロセスシミュレーターはAspen Plusを使用しています。",
+    "model": "We are using Aspen Plus as the process simulator.",
+    "category": "process"
+  },
+  {
+    "jp": "ターンダウン比は最低30パーセントを確保してください。",
+    "model": "Please ensure a turndown ratio of at least 30 percent.",
+    "category": "process"
+  },
+  {
+    "jp": "蒸発器の濃縮率は3倍です。",
+    "model": "The concentration ratio in the evaporator is 3 times.",
+    "category": "process"
+  },
+  {
+    "jp": "プロセスの安定運転には2時間ほどかかります。",
+    "model": "It takes about two hours to reach stable operation.",
+    "category": "process"
+  },
+  {
+    "jp": "原料組成のばらつきが製品品質に影響します。",
+    "model": "Variations in feedstock composition affect product quality.",
+    "category": "process"
+  },
+  {
+    "jp": "ユーティリティの仕様を確定する必要があります。",
+    "model": "We need to finalize the utility specifications.",
+    "category": "process"
+  },
+  {
+    "jp": "プロセスデザインの代替案を3つ検討しています。",
+    "model": "We are considering three alternative process designs.",
+    "category": "process"
+  }
+]

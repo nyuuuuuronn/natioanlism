@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base application theme. The real styling is done by Compose (see ui/theme).
+         This only needs to be a Material3 theme so the splash/system bars behave. -->
+    <style name="Theme.Eibunsaku" parent="android:Theme.Material.NoActionBar">
+        <item name="android:statusBarColor">#0c0a09</item>
+        <item name="android:navigationBarColor">#0c0a09</item>
+        <item name="android:windowBackground">#0c0a09</item>
+    </style>
+</resources>
